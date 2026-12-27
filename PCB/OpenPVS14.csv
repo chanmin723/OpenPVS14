@@ -1,0 +1,19 @@
+Reference,Qty,Value,Manufacturer_Part_Number,Link,Option
+"C1,C2,C3",3,10uF,,,
+C4,1,1uF,,,
+"C5,C6",2,100nF,,,
+D1,1,LED_ORANGE,,,
+J8,1,Pigtail,,,
+L1,1,1uH,CIGT201610EH1R0MNE,,
+R1,1,10kΩ,,,
+R2,1,1MΩ,,,
+R3,1,270Ω,,,
+R4,1,649kΩ,,,
+U1,1,TPS610992YFFR,TPS610992YFFR,,
+U2,1,TPS3899DL28DSER,TPS3899DL28DSER,,
+U3,1,R5527K001C-TR,R5527K001C-TR,,
+U4,1,TPS3899DL11DSER,TPS3899DL11DSER,,
+"J5,J7",2,Pogo_Pin,,https://ko.aliexpress.com/item/1005011879786467.html,"4.5mm, DIP or SMD"
+J6,1,Pogo_Pin or Leaf Spring Contact,,,1.225mm
+SW1,1,SW_Rotary_2x3,,https://ko.aliexpress.com/item/1005013163216314.html,2P3T
+,1,Potentiometer,,https://ko.aliexpress.com/item/1005009786579451.html,250K
